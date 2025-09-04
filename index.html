@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Hackathon</title>
+    <!-- <-- Font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- css bootstrap link -->
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- js bootstrap link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</head>
+
+<body>
+    <section>
+        <div class="circle"></div>
+        <header>
+            <a href="#" class="logo" style="display: flex ; width: 100px; height: 100px; "> <img
+                    src="./Starbucks-logo-removebg-preview (1) (1).png" alt=""></a>
+            <ul>
+                <li><a href="#"></a>home</li>
+                <li><a href="#"></a>menu</li>
+                <li><a href="#"></a>what's new</li>
+                <li><a href="#"></a>contect us</li>
+            </ul>
+
+        </header>
+        <div class="content">
+            <div class="textbox">
+                <h2> It's not just a coffee <br> It's <span style="color: green;">starbucks</span></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati, officiis quidem consectetur eum
+                    minima reiciendis, quas ad expedita distinctio dolorem aliquid incidunt enim nam maxime possimus
+                    similique molestiae porro. Praesentium.</p>
+                <button>learn more</button>
+            </div>
+            <div class="imgbox">
+                <img id="ImageSlider" src="./paper_cup-removebg-preview (1).png" alt="cup of hoot coffe latte"
+                    class="starbucks">
+
+
+            </div>
+        </div>
+        <ul class="thumb">
+            <li class="cup"> <img src="./cream_coffee-removebg-preview (1).png"
+                    onclick="imgslider('img1.png');changeirclecolor=('#017143') " alt="cream coffee"></li>
+            <li class="paper cup"> <img src="./paper_cup-removebg-preview (1).png"
+                    onclick="imgslider('img2.png');changeirclecolor=('#eb7495') " alt="paper cup hot coffee"></li>
+            <li class="caremail"> <img src="./caremail_coffe-removebg-preview (1).png"
+                    onclick="imgslider('img3.png');changeirclecolor=('#d752b1') " alt="caramile coffee"></li>
+        </ul>
+    </section>
+   
+
+    <div class="slider">
+        <img id="sliderImage"
+            src="https://starbucks-menus.com/wp-content/uploads/2025/02/starbucks-frappuccino-menu.webp">
+
+        <div class="right-arrow" onclick="next()"><i class="fa-solid fa-angle-right"></i></div>
+
+
+        <div class="left-arrow" onclick="prev()"><i class="fa-solid fa-angle-left"></i></div>
+        
+    </div>
+<!-- <div class="btn"><button>hhg</button></div> -->
+
+
+<!-- <select name="main" id="main">
+    <div class="slider-container">
+        <button class="arrow left">&#8249;</button>
+        <div class="slider" id="slider">
+            <div class="card"><img src="https://via.placeholder.com/250x150?text=1" alt=""></div>
+            <div class="card"><img src="https://via.placeholder.com/250x150?text=2" alt=""></div>
+            <div class="card"><img src="https://via.placeholder.com/250x150?text=3" alt=""></div>
+            <div class="card"><img src="https://via.placeholder.com/250x150?text=4" alt=""></div>
+            <div class="card"><img src="https://via.placeholder.com/250x150?text=5" alt=""></div>
+        </div>
+        <button class="arrow right">&#8250;</button>
+    </div>
+</select> -->
+<div>
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="./pink.jpeg" class="img-fluid rounded-start" alt="...">
+      
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+  </div>
+  
+</div>
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="./pink.jpeg" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+    </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+</html>
